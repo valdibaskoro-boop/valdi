@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Bulan Asyara ❤️</title>
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(to bottom,#fff0f5,#ffe4ef);
+text-align:center;
+color:#444;
+}
+.card{
+max-width:900px;
+margin:auto;
+background:white;
+padding:20px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+button{
+padding:14px 25px;
+border:none;
+border-radius:999px;
+background:#f48fb1;
+color:white;
+font-size:16px;
+}
+.gallery img{
+width:220px;
+height:220px;
+object-fit:cover;
+margin:5px;
+border-radius:15px;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+<h1>Untuk Bulan Asyara ❤️</h1>
+<p>Dari pura-pura kepencet IG call sampai hampir 2 tahun ✨</p>
+
+<button onclick="document.getElementById('music').play()">
+Klik di sini ya sayang 🤍
+</button>
+
+<br><br>
+
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+
+<p><b>Tanggal Jadian:</b> 02/07/2024</p>
+
+<audio id="music" loop>
+<source src="lagu.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+</body>
+</html>
